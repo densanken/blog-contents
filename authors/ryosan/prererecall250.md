@@ -78,3 +78,15 @@ https://www.youtube.com/watch?v=5C03bOHAQ7o&t=152s
 それではエンディング曲はこの曲で。
 
 https://www.youtube.com/watch?v=7zp1TbLFPp8
+
+---
+
+## 中山競馬場のトークショー
+
+https://jra-fun.jp/event/nakayama/202605/
+
+中山競馬場で益田さん（とふぉのさん）のトークショーが開催されるらしいです。楽しみですね～！！！
+
+…………
+
+体調崩して行けませんでした！！！
