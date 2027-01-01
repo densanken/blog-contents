@@ -36,16 +36,16 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Set up sfw
-        uses: socketdev/action@ba6de6cc0565af1f42295590380973573297e31f # v1.3.2
-        with:
-          mode: firewall-free
-
       - name: Set up pnpm and Node.js
         uses: pnpm/setup@731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1 # v3.2.0
         with:
           node-version-file: .nvmrc
           install: false
+
+      - name: Set up sfw
+        uses: socketdev/action@9ba0dc64cc8718a5e775c1cbcad779f4788bf6a6 # v1.4.0
+        with:
+          mode: firewall-free
 
       - name: Install dependencies
         run: sfw pnpm install --frozen-lockfile
